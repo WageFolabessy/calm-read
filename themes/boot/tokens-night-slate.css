@@ -1,0 +1,15 @@
+html:not([data-teduh-runtime]) {
+  --teduh-scheme: dark;
+  --teduh-bg-base: #1D222D;
+  --teduh-bg-surface: #252B38;
+  --teduh-bg-elevated: #2E3646;
+  --teduh-text-primary: #D8DEE9;
+  --teduh-text-secondary: #A5B0C2;
+  --teduh-border: #768399;
+  --teduh-accent: #82B1E3;
+  --teduh-accent-hover: #9AC2EE;
+  --teduh-accent-text: #161B24;
+  --teduh-selection-bg: #314866;
+  --teduh-selection-text: #E6ECF5;
+  --teduh-shadow: 0 2px 10px rgba(9, 12, 18, 0.32);
+}

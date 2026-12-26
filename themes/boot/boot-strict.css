@@ -1,0 +1,86 @@
+/* Additional strict mode overrides during initial navigation (pre-DOM, FOUC-free) */
+html:not([data-teduh-runtime]) :is(
+  div:not([role="img"]):not([role="progressbar"]):not([role="slider"]):not([role="switch"]):not([aria-hidden="true"]),
+  section,
+  form,
+  ul,
+  ol,
+  dl,
+  tbody,
+  tfoot
+) {
+  background-color: var(--teduh-bg-base) !important;
+  color: var(--teduh-text-primary) !important;
+  border-color: var(--teduh-border) !important;
+}
+
+html:not([data-teduh-runtime]) :is(
+  header,
+  footer,
+  nav,
+  aside,
+  dialog,
+  details,
+  fieldset,
+  blockquote,
+  pre,
+  table,
+  [role="banner"],
+  [role="navigation"],
+  [role="complementary"],
+  [role="contentinfo"],
+  [role="dialog"],
+  [class*="card"]:not(img):not(svg):not(a):not(span),
+  [class*="panel"]:not(img):not(svg):not(span),
+  [class*="sidebar"]:not(img):not(svg),
+  [class*="navbar"]:not(img):not(svg),
+  [class*="topbar"]:not(img):not(svg),
+  [class*="dropdown"]:not(img):not(svg),
+  [class*="popover"]:not(img):not(svg),
+  [class*="modal"]:not(img):not(svg),
+  [class*="bg-white"]:not(img):not(svg),
+  [class*="bg-black"]:not(img):not(svg)
+) {
+  background-color: var(--teduh-bg-surface) !important;
+  color: var(--teduh-text-primary) !important;
+  border-color: var(--teduh-border) !important;
+  box-shadow: var(--teduh-shadow) !important;
+}
+
+html:not([data-teduh-runtime]) :is(span:not(pre *):not(code *), strong, em, b, i) {
+  color: inherit !important;
+}
+
+html:not([data-teduh-runtime]) :is(
+  button,
+  [role="button"],
+  input[type="button"],
+  input[type="reset"],
+  a[class*="btn"],
+  a[class*="button"]
+) {
+  background-color: var(--teduh-bg-elevated) !important;
+  color: var(--teduh-text-primary) !important;
+  border-color: var(--teduh-border) !important;
+}
+
+html:not([data-teduh-runtime]) :is(
+  button[type="submit"],
+  input[type="submit"],
+  [class*="btn-primary"],
+  [class*="button-primary"]
+) {
+  background-color: var(--teduh-accent) !important;
+  color: var(--teduh-accent-text) !important;
+  border-color: var(--teduh-accent) !important;
+}
+
+html:not([data-teduh-runtime]) :is(
+  button[type="submit"],
+  input[type="submit"],
+  [class*="btn-primary"],
+  [class*="button-primary"]
+):is(:hover, :active) {
+  background-color: var(--teduh-accent-hover) !important;
+  color: var(--teduh-accent-text) !important;
+}

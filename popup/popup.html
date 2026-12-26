@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teduh Baca</title>
+  <link rel="stylesheet" href="./popup.css">
+</head>
+<body>
+  <header class="shell-header">
+    <div class="brand-row">
+      <div class="brand-identity">
+        <img src="../icons/icon-32.png" alt="Teduh Baca icon" width="24" height="24" class="brand-icon">
+        <h1 class="brand-title">Teduh Baca</h1>
+      </div>
+      <span id="site-status-badge" class="status-badge" data-tone="neutral">Loading</span>
+    </div>
+
+    <div class="host-box">
+      <p id="active-hostname" class="host-name">Checking tab...</p>
+      <p id="host-note" class="host-note" hidden></p>
+    </div>
+
+    <button id="site-toggle-btn" type="button" class="primary-btn" disabled>
+      Enable on this site
+    </button>
+  </header>
+
+  <main class="shell-main">
+    <section class="panel-section" aria-labelledby="heading-controls">
+      <h2 id="heading-controls" class="visually-hidden">Global Controls</h2>
+      <div class="switch-row">
+        <div class="switch-copy">
+          <label for="global-pause-toggle" class="switch-title">Pause all sites</label>
+          <p class="switch-desc">Temporarily disable styling without removing saved sites</p>
+        </div>
+        <input id="global-pause-toggle" type="checkbox" class="tactile-switch">
+      </div>
+    </section>
+
+    <section class="panel-section" aria-labelledby="heading-palettes">
+      <div class="section-head">
+        <h2 id="heading-palettes" class="section-title">Color Palettes</h2>
+        <span id="palette-mode-hint" class="section-meta">Manual selection</span>
+      </div>
+      <div id="preset-grid" class="preset-grid" role="radiogroup" aria-labelledby="heading-palettes"></div>
+    </section>
+
+    <section class="panel-section" aria-labelledby="heading-auto-scheme">
+      <div class="switch-row">
+        <div class="switch-copy">
+          <label for="auto-os-toggle" class="switch-title">Follow system Light/Dark mode</label>
+          <p class="switch-desc">Switch day and night palettes automatically with OS theme</p>
+        </div>
+        <input id="auto-os-toggle" type="checkbox" class="tactile-switch">
+      </div>
+
+      <div id="auto-pair-box" class="pair-grid" hidden>
+        <div class="field-group">
+          <label for="day-preset-select" class="field-label">Day Preset</label>
+          <select id="day-preset-select" class="field-select" autocomplete="off"></select>
+        </div>
+        <div class="field-group">
+          <label for="night-preset-select" class="field-label">Night Preset</label>
+          <select id="night-preset-select" class="field-select" autocomplete="off"></select>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel-section" aria-labelledby="heading-intensity">
+      <h2 id="heading-intensity" class="section-title">Intensity Level</h2>
+      <div class="segment-group" role="radiogroup" aria-labelledby="heading-intensity">
+        <button id="intensity-soft-btn" type="button" class="segment-btn" role="radio" aria-checked="true" data-intensity="soft">
+          <span class="segment-name">Soft</span>
+          <span class="segment-caption">Preserve cards &amp; site accents</span>
+        </button>
+        <button id="intensity-strict-btn" type="button" class="segment-btn" role="radio" aria-checked="false" data-intensity="strict">
+          <span class="segment-name">Strict</span>
+          <span class="segment-caption">Override stubborn backgrounds</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="panel-section" aria-labelledby="heading-sites">
+      <div class="section-head">
+        <h2 id="heading-sites" class="section-title">Active Sites</h2>
+        <span id="sites-count" class="section-meta">0 sites</span>
+      </div>
+      <ul id="enabled-sites-list" class="sites-list"></ul>
+      <p id="empty-sites-note" class="empty-note">No active sites yet. Open a reading page and enable it above.</p>
+    </section>
+  </main>
+
+  <script type="module" src="./popup.js"></script>
+</body>
+</html>
