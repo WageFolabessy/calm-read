@@ -17,7 +17,7 @@ import {
   reconcileSitesWithPermissions
 } from "./shared/storage-schema.js";
 
-const DYNAMIC_SCRIPT_ID = "teduh-baca-dynamic-styles";
+const DYNAMIC_SCRIPT_ID = "calm-read-dynamic-styles";
 
 let mutationQueue = Promise.resolve();
 
@@ -96,14 +96,14 @@ function pageApplyRuntimeAttributes(config) {
     return { hasCss: true };
   }
   const hasCss =
-    getComputedStyle(root).getPropertyValue("--teduh-runtime-ready").trim() === "1";
+    getComputedStyle(root).getPropertyValue("--calm-read-runtime-ready").trim() === "1";
 
-  root.setAttribute("data-teduh-runtime", "on");
-  root.setAttribute("data-teduh-mode", config.autoOsScheme ? "auto" : "manual");
-  root.setAttribute("data-teduh-theme", config.activePreset);
-  root.setAttribute("data-teduh-day", config.dayPreset);
-  root.setAttribute("data-teduh-night", config.nightPreset);
-  root.setAttribute("data-teduh-intensity", config.intensity);
+  root.setAttribute("data-calm-read-runtime", "on");
+  root.setAttribute("data-calm-read-mode", config.autoOsScheme ? "auto" : "manual");
+  root.setAttribute("data-calm-read-theme", config.activePreset);
+  root.setAttribute("data-calm-read-day", config.dayPreset);
+  root.setAttribute("data-calm-read-night", config.nightPreset);
+  root.setAttribute("data-calm-read-intensity", config.intensity);
 
   return { hasCss };
 }
@@ -113,12 +113,12 @@ function pageDisableRuntimeAttributes() {
   if (!root) {
     return;
   }
-  root.setAttribute("data-teduh-runtime", "off");
-  root.removeAttribute("data-teduh-mode");
-  root.removeAttribute("data-teduh-theme");
-  root.removeAttribute("data-teduh-day");
-  root.removeAttribute("data-teduh-night");
-  root.removeAttribute("data-teduh-intensity");
+  root.setAttribute("data-calm-read-runtime", "off");
+  root.removeAttribute("data-calm-read-mode");
+  root.removeAttribute("data-calm-read-theme");
+  root.removeAttribute("data-calm-read-day");
+  root.removeAttribute("data-calm-read-night");
+  root.removeAttribute("data-calm-read-intensity");
 }
 
 async function applyThemeToOpenTab(tabId, state) {

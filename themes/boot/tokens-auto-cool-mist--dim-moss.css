@@ -1,33 +1,33 @@
-html:not([data-teduh-runtime]) {
-  --teduh-scheme: light;
-  --teduh-bg-base: #EAEEF3;
-  --teduh-bg-surface: #E0E6ED;
-  --teduh-bg-elevated: #D4DCE6;
-  --teduh-text-primary: #222A36;
-  --teduh-text-secondary: #465264;
-  --teduh-border: #69778C;
-  --teduh-accent: #1E568A;
-  --teduh-accent-hover: #16436E;
-  --teduh-accent-text: #F2F5F9;
-  --teduh-selection-bg: #C9DCF0;
-  --teduh-selection-text: #18202B;
-  --teduh-shadow: 0 2px 8px rgba(34, 42, 54, 0.08);
+html:not([data-calm-read-runtime]) {
+  --calm-read-scheme: light;
+  --calm-read-bg-base: #EAEEF3;
+  --calm-read-bg-surface: #E0E6ED;
+  --calm-read-bg-elevated: #D4DCE6;
+  --calm-read-text-primary: #222A36;
+  --calm-read-text-secondary: #465264;
+  --calm-read-border: #69778C;
+  --calm-read-accent: #1E568A;
+  --calm-read-accent-hover: #16436E;
+  --calm-read-accent-text: #F2F5F9;
+  --calm-read-selection-bg: #C9DCF0;
+  --calm-read-selection-text: #18202B;
+  --calm-read-shadow: 0 2px 8px rgba(34, 42, 54, 0.08);
 }
 
 @media (prefers-color-scheme: dark) {
-  html:not([data-teduh-runtime]) {
-    --teduh-scheme: dark;
-    --teduh-bg-base: #1F2623;
-    --teduh-bg-surface: #27302C;
-    --teduh-bg-elevated: #303B36;
-    --teduh-text-primary: #DDD8CA;
-    --teduh-text-secondary: #AFA99A;
-    --teduh-border: #7A877F;
-    --teduh-accent: #7FB595;
-    --teduh-accent-hover: #94C7A9;
-    --teduh-accent-text: #17201C;
-    --teduh-selection-bg: #355043;
-    --teduh-selection-text: #EAE5D7;
-    --teduh-shadow: 0 2px 10px rgba(10, 14, 12, 0.28);
+  html:not([data-calm-read-runtime]) {
+    --calm-read-scheme: dark;
+    --calm-read-bg-base: #1F2623;
+    --calm-read-bg-surface: #27302C;
+    --calm-read-bg-elevated: #303B36;
+    --calm-read-text-primary: #DDD8CA;
+    --calm-read-text-secondary: #AFA99A;
+    --calm-read-border: #7A877F;
+    --calm-read-accent: #7FB595;
+    --calm-read-accent-hover: #94C7A9;
+    --calm-read-accent-text: #17201C;
+    --calm-read-selection-bg: #355043;
+    --calm-read-selection-text: #EAE5D7;
+    --calm-read-shadow: 0 2px 10px rgba(10, 14, 12, 0.28);
   }
 }

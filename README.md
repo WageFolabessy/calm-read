@@ -1,12 +1,12 @@
-# Teduh Baca
+# Calm Read
 
-Teduh Baca is a Manifest V3 Microsoft Edge extension that replaces pure white (`#FFFFFF`) and pure black (`#000000`) website backgrounds with soft reading palettes.
+Calm Read is a Manifest V3 Microsoft Edge extension that replaces pure white (`#FFFFFF`) and pure black (`#000000`) website backgrounds with soft reading palettes.
 
 The color palettes are tuned for matte (anti-glare) 100% sRGB IPS laptop panels such as the Acer Swift Go 14. On an IPS panel, pure black saves no power and makes gray backlight bleed (*IPS glow*) stand out in dim rooms, while pure white at high brightness hits a 21:1 contrast ratio that fatigues the eyes quickly.
 
 ## How it works
 
-The extension uses a per-site allowlist. Teduh Baca leaves every website untouched until you enable it from the popup menu.
+The extension uses a per-site allowlist. Calm Read leaves every website untouched until you enable it from the popup menu.
 
 - No white flash during page navigation: enabled sites are registered with `chrome.scripting.registerContentScripts`, so theme CSS applies before the browser renders the DOM.
 - Live updates without reloading: changing the palette, pausing globally, or removing a site updates all matching open tabs right away.
@@ -33,16 +33,16 @@ You can pick a fixed palette or turn on **Follow system Light/Dark mode** to swi
 1. Open `edge://extensions` in Microsoft Edge.
 2. Enable **Developer mode** in the left sidebar.
 3. Click **Load unpacked** and select this repository's root folder.
-4. Open a supported `http://` or `https://` website, click the Teduh Baca toolbar icon, and select **Enable on this site**.
+4. Open a supported `http://` or `https://` website, click the Calm Read toolbar icon, and select **Enable on this site**.
 
 ## Adding per-site CSS overrides
 
 If a specific component needs a manual adjustment, edit `themes/custom-sites.css`. That file loads last. Wrap your selectors with the runtime guard below so overrides turn off automatically when the extension is paused:
 
 ```css
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) .custom-component-class {
-  background-color: var(--teduh-bg-surface) !important;
-  color: var(--teduh-text-primary) !important;
-  border-color: var(--teduh-border) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) .custom-component-class {
+  background-color: var(--calm-read-bg-surface) !important;
+  color: var(--calm-read-text-primary) !important;
+  border-color: var(--calm-read-border) !important;
 }
 ```

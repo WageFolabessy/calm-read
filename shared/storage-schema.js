@@ -1,5 +1,4 @@
 import {
-  resolvePresetId,
   isValidPresetId,
   isValidDayPresetId,
   isValidNightPresetId
@@ -9,8 +8,8 @@ import {
   originToMatchPattern
 } from "./url-guard.js";
 
-export const STORAGE_KEY = "teduhState";
-export const PENDING_ENABLE_KEY = "teduhPendingEnable";
+export const STORAGE_KEY = "calmReadState";
+export const PENDING_ENABLE_KEY = "calmReadPendingEnable";
 export const PENDING_TTL_MS = 60000;
 const MAX_SITES_LIMIT = 500;
 
@@ -30,18 +29,14 @@ export function normalizeState(raw) {
 
   const globalPaused = src.globalPaused === true;
   const autoOsScheme = src.autoOsScheme === true;
-  const resolvedActive = resolvePresetId(src.activePreset);
-  const resolvedDay = resolvePresetId(src.dayPreset);
-  const resolvedNight = resolvePresetId(src.nightPreset);
-
-  const activePreset = isValidPresetId(resolvedActive)
-    ? resolvedActive
+  const activePreset = isValidPresetId(src.activePreset)
+    ? src.activePreset
     : DEFAULT_STATE.activePreset;
-  const dayPreset = isValidDayPresetId(resolvedDay)
-    ? resolvedDay
+  const dayPreset = isValidDayPresetId(src.dayPreset)
+    ? src.dayPreset
     : DEFAULT_STATE.dayPreset;
-  const nightPreset = isValidNightPresetId(resolvedNight)
-    ? resolvedNight
+  const nightPreset = isValidNightPresetId(src.nightPreset)
+    ? src.nightPreset
     : DEFAULT_STATE.nightPreset;
   const intensity = src.intensity === "strict" ? "strict" : "soft";
 

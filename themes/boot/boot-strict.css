@@ -1,5 +1,5 @@
 /* Additional strict mode overrides during initial navigation (pre-DOM, FOUC-free) */
-html:not([data-teduh-runtime]) :is(
+html:not([data-calm-read-runtime]) :is(
   div:not([role="img"]):not([role="progressbar"]):not([role="slider"]):not([role="switch"]):not([aria-hidden="true"]),
   section,
   form,
@@ -9,12 +9,12 @@ html:not([data-teduh-runtime]) :is(
   tbody,
   tfoot
 ) {
-  background-color: var(--teduh-bg-base) !important;
-  color: var(--teduh-text-primary) !important;
-  border-color: var(--teduh-border) !important;
+  background-color: var(--calm-read-bg-base) !important;
+  color: var(--calm-read-text-primary) !important;
+  border-color: var(--calm-read-border) !important;
 }
 
-html:not([data-teduh-runtime]) :is(
+html:not([data-calm-read-runtime]) :is(
   header,
   footer,
   nav,
@@ -41,17 +41,17 @@ html:not([data-teduh-runtime]) :is(
   [class*="bg-white"]:not(img):not(svg),
   [class*="bg-black"]:not(img):not(svg)
 ) {
-  background-color: var(--teduh-bg-surface) !important;
-  color: var(--teduh-text-primary) !important;
-  border-color: var(--teduh-border) !important;
-  box-shadow: var(--teduh-shadow) !important;
+  background-color: var(--calm-read-bg-surface) !important;
+  color: var(--calm-read-text-primary) !important;
+  border-color: var(--calm-read-border) !important;
+  box-shadow: var(--calm-read-shadow) !important;
 }
 
-html:not([data-teduh-runtime]) :is(span:not(pre *):not(code *), strong, em, b, i) {
+html:not([data-calm-read-runtime]) :is(span:not(pre *):not(code *), strong, em, b, i) {
   color: inherit !important;
 }
 
-html:not([data-teduh-runtime]) :is(
+html:not([data-calm-read-runtime]) :is(
   button,
   [role="button"],
   input[type="button"],
@@ -59,28 +59,28 @@ html:not([data-teduh-runtime]) :is(
   a[class*="btn"],
   a[class*="button"]
 ) {
-  background-color: var(--teduh-bg-elevated) !important;
-  color: var(--teduh-text-primary) !important;
-  border-color: var(--teduh-border) !important;
+  background-color: var(--calm-read-bg-elevated) !important;
+  color: var(--calm-read-text-primary) !important;
+  border-color: var(--calm-read-border) !important;
 }
 
-html:not([data-teduh-runtime]) :is(
+html:not([data-calm-read-runtime]) :is(
   button[type="submit"],
   input[type="submit"],
   [class*="btn-primary"],
   [class*="button-primary"]
 ) {
-  background-color: var(--teduh-accent) !important;
-  color: var(--teduh-accent-text) !important;
-  border-color: var(--teduh-accent) !important;
+  background-color: var(--calm-read-accent) !important;
+  color: var(--calm-read-accent-text) !important;
+  border-color: var(--calm-read-accent) !important;
 }
 
-html:not([data-teduh-runtime]) :is(
+html:not([data-calm-read-runtime]) :is(
   button[type="submit"],
   input[type="submit"],
   [class*="btn-primary"],
   [class*="button-primary"]
 ):is(:hover, :active) {
-  background-color: var(--teduh-accent-hover) !important;
-  color: var(--teduh-accent-text) !important;
+  background-color: var(--calm-read-accent-hover) !important;
+  color: var(--calm-read-accent-text) !important;
 }

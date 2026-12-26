@@ -1,4 +1,4 @@
 /* Optional per-site CSS overrides loaded after engine-base.css and runtime.css.
- * Scope rules under html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"])
+ * Scope rules under html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"])
  * so custom overrides turn off automatically when the extension is paused.
  */

@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "Teduh Baca",
-  "short_name": "Teduh Baca",
+  "name": "Calm Read",
+  "short_name": "Calm Read",
   "version": "1.0.0",
   "description": "Replaces pure black and pure white web backgrounds with soft reading palettes tuned for matte IPS displays.",
   "minimum_chrome_version": "114",
@@ -12,7 +12,7 @@
     "128": "icons/icon-128.png"
   },
   "action": {
-    "default_title": "Teduh Baca — Site Color Settings",
+    "default_title": "Calm Read — Site Color Settings",
     "default_popup": "popup/popup.html",
     "default_icon": {
       "16": "icons/icon-16.png",

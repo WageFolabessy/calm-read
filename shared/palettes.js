@@ -15,13 +15,6 @@ export const NIGHT_PRESET_IDS = Object.freeze([
   "night-slate"
 ]);
 
-export const LEGACY_PRESET_ID_MAP = Object.freeze({
-  "kertas-hangat": "warm-paper",
-  "kabut-sejuk": "cool-mist",
-  "lumut-redup": "dim-moss",
-  "sabak-malam": "night-slate"
-});
-
 export const INTENSITY_MODES = Object.freeze(["soft", "strict"]);
 
 export const RUNTIME_INJECT_FILES = Object.freeze([
@@ -117,18 +110,6 @@ export const PALETTES = Object.freeze({
   })
 });
 
-export function resolvePresetId(id) {
-  if (typeof id !== "string") {
-    return null;
-  }
-  if (PRESET_ORDER.includes(id)) {
-    return id;
-  }
-  return Object.prototype.hasOwnProperty.call(LEGACY_PRESET_ID_MAP, id)
-    ? LEGACY_PRESET_ID_MAP[id]
-    : null;
-}
-
 export function isValidPresetId(id) {
   return typeof id === "string" && PRESET_ORDER.includes(id);
 }
@@ -142,13 +123,9 @@ export function isValidNightPresetId(id) {
 }
 
 export function getBootCssFiles(state) {
-  const resolvedDay = resolvePresetId(state?.dayPreset);
-  const resolvedNight = resolvePresetId(state?.nightPreset);
-  const resolvedActive = resolvePresetId(state?.activePreset);
-
-  const dayId = isValidDayPresetId(resolvedDay) ? resolvedDay : "warm-paper";
-  const nightId = isValidNightPresetId(resolvedNight) ? resolvedNight : "dim-moss";
-  const activeId = isValidPresetId(resolvedActive) ? resolvedActive : "warm-paper";
+  const dayId = isValidDayPresetId(state?.dayPreset) ? state.dayPreset : "warm-paper";
+  const nightId = isValidNightPresetId(state?.nightPreset) ? state.nightPreset : "dim-moss";
+  const activeId = isValidPresetId(state?.activePreset) ? state.activePreset : "warm-paper";
 
   const tokenFile = state?.autoOsScheme
     ? `themes/boot/tokens-auto-${dayId}--${nightId}.css`

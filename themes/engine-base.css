@@ -1,32 +1,32 @@
 /* Soft mode base rules (active during pre-DOM boot and live runtime) */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) {
-  color-scheme: var(--teduh-scheme) !important;
-  background-color: var(--teduh-bg-base) !important;
-  color: var(--teduh-text-primary) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) {
+  color-scheme: var(--calm-read-scheme) !important;
+  background-color: var(--calm-read-bg-base) !important;
+  color: var(--calm-read-text-primary) !important;
 }
 
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) body {
-  background-color: var(--teduh-bg-base) !important;
-  color: var(--teduh-text-primary) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) body {
+  background-color: var(--calm-read-bg-base) !important;
+  color: var(--calm-read-text-primary) !important;
 }
 
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) ::selection {
-  background-color: var(--teduh-selection-bg) !important;
-  color: var(--teduh-selection-text) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) ::selection {
+  background-color: var(--calm-read-selection-bg) !important;
+  color: var(--calm-read-selection-text) !important;
 }
 
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :focus-visible {
-  outline: 2px solid var(--teduh-accent) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :focus-visible {
+  outline: 2px solid var(--calm-read-accent) !important;
   outline-offset: 2px !important;
 }
 
 /* Preserve media so images, video, canvas, and SVG illustrations stay unaltered */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(img, picture, video, canvas, svg) {
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(img, picture, video, canvas, svg) {
   background-color: transparent;
 }
 
 /* Primary content containers */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(
   main,
   [role="main"],
   article,
@@ -37,12 +37,12 @@ html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
   #main,
   #main-content
 ) {
-  background-color: var(--teduh-bg-base) !important;
-  color: var(--teduh-text-primary) !important;
+  background-color: var(--calm-read-bg-base) !important;
+  color: var(--calm-read-text-primary) !important;
 }
 
 /* Cards, panels, navigation, quotes, tables, and code blocks */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(
   header,
   footer,
   nav,
@@ -67,27 +67,27 @@ html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
   [class*="popover"]:not(img):not(svg),
   [class*="modal"]:not(img):not(svg)
 ) {
-  background-color: var(--teduh-bg-surface) !important;
-  color: var(--teduh-text-primary) !important;
-  border-color: var(--teduh-border) !important;
+  background-color: var(--calm-read-bg-surface) !important;
+  color: var(--calm-read-text-primary) !important;
+  border-color: var(--calm-read-border) !important;
 }
 
 /* Elevated surfaces: inline code, kbd, and table headers */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(:not(pre) > code, kbd, samp, thead, th) {
-  background-color: var(--teduh-bg-elevated) !important;
-  color: var(--teduh-text-primary) !important;
-  border-color: var(--teduh-border) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(:not(pre) > code, kbd, samp, thead, th) {
+  background-color: var(--calm-read-bg-elevated) !important;
+  color: var(--calm-read-text-primary) !important;
+  border-color: var(--calm-read-border) !important;
 }
 
 /* Primary body typography */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(
   h1, h2, h3, h4, h5, h6, p, li, dt, dd, td, label, legend, summary
 ) {
-  color: var(--teduh-text-primary) !important;
+  color: var(--calm-read-text-primary) !important;
 }
 
 /* Secondary typography and captions */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(
   small,
   figcaption,
   time,
@@ -99,50 +99,50 @@ html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
   [class*="caption"],
   [class*="timestamp"]
 ) {
-  color: var(--teduh-text-secondary) !important;
+  color: var(--calm-read-text-secondary) !important;
 }
 
 /* Table borders and dividers */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(hr, tr, td, th, table, blockquote) {
-  border-color: var(--teduh-border) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(hr, tr, td, th, table, blockquote) {
+  border-color: var(--calm-read-border) !important;
 }
 
 /* Text links (excludes block-card wrappers and button-styled links) */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) a:not([role="button"]):not([class*="btn"]):not([class*="button"]):not(:has(div, article, section, figure)) {
-  color: var(--teduh-accent) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) a:not([role="button"]):not([class*="btn"]):not([class*="button"]):not(:has(div, article, section, figure)) {
+  color: var(--calm-read-accent) !important;
 }
 
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) a:not([role="button"]):not([class*="btn"]):not([class*="button"]):not(:has(div, article, section, figure)):is(:hover, :active) {
-  color: var(--teduh-accent-hover) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) a:not([role="button"]):not([class*="btn"]):not([class*="button"]):not(:has(div, article, section, figure)):is(:hover, :active) {
+  color: var(--calm-read-accent-hover) !important;
 }
 
 /* Form inputs and controls */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(
   input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]):not([type="submit"]):not([type="button"]):not([type="reset"]):not([type="image"]),
   textarea,
   select
 ) {
-  background-color: var(--teduh-bg-elevated) !important;
-  color: var(--teduh-text-primary) !important;
-  border-color: var(--teduh-border) !important;
+  background-color: var(--calm-read-bg-elevated) !important;
+  color: var(--calm-read-text-primary) !important;
+  border-color: var(--calm-read-border) !important;
 }
 
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(input, textarea)::placeholder {
-  color: var(--teduh-text-secondary) !important;
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(input, textarea)::placeholder {
+  color: var(--calm-read-text-secondary) !important;
   opacity: 0.9 !important;
 }
 
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(
   input[type="checkbox"],
   input[type="radio"],
   input[type="range"],
   progress
 ) {
-  accent-color: var(--teduh-accent) !important;
+  accent-color: var(--calm-read-accent) !important;
 }
 
 /* Override inline pure white/black backgrounds */
-html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
+html:where(:not([data-calm-read-runtime]), [data-calm-read-runtime="on"]) :is(
   [style*="background:#fff" i],
   [style*="background: #fff" i],
   [style*="background-color:#fff" i],
@@ -156,6 +156,6 @@ html:where(:not([data-teduh-runtime]), [data-teduh-runtime="on"]) :is(
   [style*="background-color: black" i],
   [style*="background-color: rgb(0, 0, 0)" i]
 ) {
-  background-color: var(--teduh-bg-surface) !important;
-  color: var(--teduh-text-primary) !important;
+  background-color: var(--calm-read-bg-surface) !important;
+  color: var(--calm-read-text-primary) !important;
 }
